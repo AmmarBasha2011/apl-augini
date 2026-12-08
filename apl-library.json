@@ -1,0 +1,20 @@
+{
+  "name": "augini",
+  "package": "augini",
+  "version": "1.0.0",
+  "title": "مكتبة augini للغة APL",
+  "description": "مكتبة augini للغة APL. كلمات عربية للغة APL تلف حزمة augini.",
+  "entry": "augini_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "augini"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "augini"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-augini"
+}
